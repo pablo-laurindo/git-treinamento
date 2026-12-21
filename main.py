@@ -1,2 +1,2 @@
 print('Olá, Mundo!')
-print('Estou aprendendo Git!')
+print('Estou aprendendo Git e Github!')
