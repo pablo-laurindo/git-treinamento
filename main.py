@@ -1,6 +1,6 @@
-print('Bom dia!')
+print('Boa tarde!')
 print('Estou aprendendo Git e Github!')
 
 def somar(a, b):
     return a + b
-printa(somar(10, 5))
+print(somar(10, 5))
