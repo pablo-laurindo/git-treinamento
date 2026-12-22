@@ -1,4 +1,4 @@
-print('Olá, Mundo!')
+print('Boa tarde!')
 print('Estou aprendendo Git e Github!')
 
 def somar(a, b):
